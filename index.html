@@ -1,0 +1,113 @@
+---
+layout: null
+---
+{% capture divider %}
+---
+{% endcapture %}
+{% assign keys = "00-giris 01-outline 02-mutants 03-mutant-analysis 04-contributions 05-pipeline 06-code-review 07-mutagenesis 08-operators 09-heuristics 10-ast 11-mutant-history 12-evaluation 13-conclusion 14-demo 15-thank-you" | split: " " %}
+{% capture citations %}<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank">Petrović et al. (2021) · CC BY 4.0 · IEEE Transactions on Software Engineering</a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank"></a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank">Discount example</a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank">Discount example</a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank">Petrović et al. (2021) · CC BY 4.0 · §§2–4</a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank">Petrović et al. (2021) · CC BY 4.0 · Fig. 1 · §2</a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank">Petrović et al. (2021) · CC BY 4.0 · Fig. 3 · §2.3</a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank">Petrović et al. (2021) · CC BY 4.0 · §2.2</a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank">Petrović et al. (2021) · CC BY 4.0 · Table 1 · §2.2</a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank">Petrović et al. (2021) · CC BY 4.0 · §3</a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank">Petrović et al. (2021) · CC BY 4.0 · §3.1 · Simplified AST</a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank">Petrović et al. (2021) · CC BY 4.0 · §4 · Listings 1–2</a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank">Petrović et al. (2021) · CC BY 4.0 · Fig. 6 · Table 5 · §§5.1, 5.5</a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank">Petrović et al. (2021) · CC BY 4.0 · Conclusion</a>%%<a href="https://pitest.org/quickstart/maven/" target="_blank">PIT documentation · Maven</a>%%<a href="https://homes.cs.washington.edu/~rjust/publ/practical_mutation_testing_tse_2021.pdf" target="_blank"></a>{% endcapture %}
+{% assign refs = citations | split: "%%" %}
+<!doctype html><html lang=en><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mutation Testing</title><link rel="stylesheet" href="./mutation-testing/style.css?v=2"><div class="ui" id="bar"><button id="menu" aria-controls="contents" aria-label="Toggle contents">☰</button> Mutation Testing <span>/</span> <strong>Presentation</strong></div>
+<nav class="ui" id="contents" aria-label="Contents"><div class="line">Contents <span>10</span></div></nav>
+<div id="viewer"><div class="ui" id="caption"><span id="title"></span><button id="full" title="Full screen (F)" aria-label="Full screen">⛶</button></div><div id="frame"><main>
+{% capture source %}{% include_relative mutation-testing/slides/00-introduction.md %}{% endcapture %}
+{% assign parts = source | split: divider %}
+{% for part in parts %}
+{% assign number = forloop.index0 | plus: 0 %}
+<section data-group="Introduction" data-key="{{ keys[number] }}">
+<header>INTRODUCTION</header>
+<div class="body">{{ part | markdownify | replace: 'src="./images/', 'src="./mutation-testing/images/' }}</div>
+<footer>{{ refs[number] }}<span></span></footer>
+</section>
+{% endfor %}
+{% capture source %}{% include_relative mutation-testing/slides/01-mutants.md %}{% endcapture %}
+{% assign parts = source | split: divider %}
+{% for part in parts %}
+{% assign number = forloop.index0 | plus: 2 %}
+<section data-group="Mutants and mutant analysis" data-key="{{ keys[number] }}">
+<header>MUTANTS AND MUTANT ANALYSIS</header>
+<div class="body">{{ part | markdownify | replace: 'src="./images/', 'src="./mutation-testing/images/' }}</div>
+<footer>{{ refs[number] }}<span></span></footer>
+</section>
+{% endfor %}
+{% capture source %}{% include_relative mutation-testing/slides/02-contributions.md %}{% endcapture %}
+{% assign parts = source | split: divider %}
+{% for part in parts %}
+{% assign number = forloop.index0 | plus: 4 %}
+<section data-group="Aim and contributions" data-key="{{ keys[number] }}">
+<header>AIM AND CONTRIBUTIONS</header>
+<div class="body">{{ part | markdownify | replace: 'src="./images/', 'src="./mutation-testing/images/' }}</div>
+<footer>{{ refs[number] }}<span></span></footer>
+</section>
+{% endfor %}
+{% capture source %}{% include_relative mutation-testing/slides/03-pipeline.md %}{% endcapture %}
+{% assign parts = source | split: divider %}
+{% for part in parts %}
+{% assign number = forloop.index0 | plus: 5 %}
+<section data-group="Pipeline" data-key="{{ keys[number] }}">
+<header>PIPELINE</header>
+<div class="body">{{ part | markdownify | replace: 'src="./images/', 'src="./mutation-testing/images/' }}</div>
+<footer>{{ refs[number] }}<span></span></footer>
+</section>
+{% endfor %}
+{% capture source %}{% include_relative mutation-testing/slides/04-mutagenesis.md %}{% endcapture %}
+{% assign parts = source | split: divider %}
+{% for part in parts %}
+{% assign number = forloop.index0 | plus: 7 %}
+<section data-group="Mutagenesis" data-key="{{ keys[number] }}">
+<header>MUTAGENESIS</header>
+<div class="body">{{ part | markdownify | replace: 'src="./images/', 'src="./mutation-testing/images/' }}</div>
+<footer>{{ refs[number] }}<span></span></footer>
+</section>
+{% endfor %}
+{% capture source %}{% include_relative mutation-testing/slides/05-heuristics.md %}{% endcapture %}
+{% assign parts = source | split: divider %}
+{% for part in parts %}
+{% assign number = forloop.index0 | plus: 9 %}
+<section data-group="Heuristics" data-key="{{ keys[number] }}">
+<header>HEURISTICS</header>
+<div class="body">{{ part | markdownify | replace: 'src="./images/', 'src="./mutation-testing/images/' }}</div>
+<footer>{{ refs[number] }}<span></span></footer>
+</section>
+{% endfor %}
+{% capture source %}{% include_relative mutation-testing/slides/06-mutant-history.md %}{% endcapture %}
+{% assign parts = source | split: divider %}
+{% for part in parts %}
+{% assign number = forloop.index0 | plus: 11 %}
+<section data-group="Mutant history" data-key="{{ keys[number] }}">
+<header>MUTANT HISTORY</header>
+<div class="body">{{ part | markdownify | replace: 'src="./images/', 'src="./mutation-testing/images/' }}</div>
+<footer>{{ refs[number] }}<span></span></footer>
+</section>
+{% endfor %}
+{% capture source %}{% include_relative mutation-testing/slides/07-evaluation.md %}{% endcapture %}
+{% assign parts = source | split: divider %}
+{% for part in parts %}
+{% assign number = forloop.index0 | plus: 12 %}
+<section data-group="Evaluation" data-key="{{ keys[number] }}">
+<header>EVALUATION</header>
+<div class="body">{{ part | markdownify | replace: 'src="./images/', 'src="./mutation-testing/images/' }}</div>
+<footer>{{ refs[number] }}<span></span></footer>
+</section>
+{% endfor %}
+{% capture source %}{% include_relative mutation-testing/slides/08-conclusion.md %}{% endcapture %}
+{% assign parts = source | split: divider %}
+{% for part in parts %}
+{% assign number = forloop.index0 | plus: 13 %}
+<section data-group="Conclusion" data-key="{{ keys[number] }}">
+<header>CONCLUSION</header>
+<div class="body">{{ part | markdownify | replace: 'src="./images/', 'src="./mutation-testing/images/' }}</div>
+<footer>{{ refs[number] }}<span></span></footer>
+</section>
+{% endfor %}
+{% capture source %}{% include_relative mutation-testing/slides/09-demo.md %}{% endcapture %}
+{% assign parts = source | split: divider %}
+{% for part in parts %}
+{% assign number = forloop.index0 | plus: 14 %}
+<section data-group="Java demo" data-key="{{ keys[number] }}">
+<header>JAVA DEMO</header>
+<div class="body">{{ part | markdownify | replace: 'src="./images/', 'src="./mutation-testing/images/' }}</div>
+<footer>{{ refs[number] }}<span></span></footer>
+</section>
+{% endfor %}
+</main></div><div class="ui" id="controls"><button id="prev">← Previous</button><span id="count"></span><button id="next">Next →</button></div></div><script src="./mutation-testing/viewer.js?v=2"></script></html>

@@ -1,10 +1,10 @@
 # Mutation Testing
 
-[Sunumu aç](https://cemilekarabulut.github.io/mutation-testing/#00-giris)
+[Sunumu aç](https://cemilekarabulut.github.io/mutation-testing-presentation/#00-giris)
 
 ## Slaytı düzenleme
 
-Aşağıdaki bölüm bağlantısından dosyayı aç. GitHub'da kalem simgesine tıkla, metni değiştir ve **Commit changes** ile main dalına kaydet. GitHub Pages yeni sürümü otomatik yayımlar. [Actions](https://github.com/cemilekarabulut/cemilekarabulut.github.io/actions) ekranında sonucu görebilirsin.
+Aşağıdaki bölüm bağlantısından dosyayı aç. GitHub'da kalem simgesine tıkla, metni değiştir ve **Commit changes** ile main dalına kaydet. GitHub Pages yeni sürümü otomatik yayımlar. [Actions](https://github.com/cemilekarabulut/mutation-testing-presentation/actions) ekranında sonucu görebilirsin.
 
 - [Introduction](slides/00-introduction.md)
 - [Mutants and mutant analysis](slides/01-mutants.md)
@@ -21,4 +21,4 @@ Her slayt `# Başlık` ile başlar. İki slayt arasındaki `---` satırını kor
 
 ## Teknik bilgiler
 
-GitHub Pages, Jekyll ile Markdown dosyalarını index.html içine ekler. style.css görünümü, viewer.js gezinmeyi yönetir. Metin veya başlık değişikliği için bu dosyalara dokunman gerekmez. Slayt ekler veya silersen index.html içindeki keys, citations ve bölüm başlangıç indekslerini de güncelle. Bu repo herkese açık olduğu için özel konuşma notlarını buraya ekleme.
+GitHub Pages, Jekyll ile Markdown dosyalarını index.html içine ekler. mutation-testing/style.css görünümü, viewer.js gezinmeyi yönetir. Metin veya başlık değişikliği için bu dosyalara dokunman gerekmez. Slayt ekler veya silersen index.html içindeki keys, citations ve bölüm başlangıç indekslerini de güncelle. Bu repo herkese açık olduğu için özel konuşma notlarını buraya ekleme.
