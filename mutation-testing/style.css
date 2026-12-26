@@ -175,3 +175,12 @@ section[data-key="08-operators"] td:last-child{white-space:nowrap}
 section[data-key="03-mutant-analysis"] table{font-size:27px}
 section[data-key="03-mutant-analysis"] td{padding:10px 14px}
 section[data-key="03-mutant-analysis"] td strong{color:#ad4235}
+
+section[data-key="15-thank-you"] h1{margin:150px 0 58px;font-size:106px}
+section[data-key="15-thank-you"] .body{max-width:1110px;color:#cad9e5}
+section[data-key="15-thank-you"] .body::before{content:"";display:block;width:76px;height:3px;background:#79ddca}
+section[data-key="15-thank-you"] p{font:26px/1.55 Arial,sans-serif;margin:26px 0;padding-left:36px;text-indent:-36px}
+section[data-key="15-thank-you"] em{font-style:italic;font-weight:400;color:inherit}
+section[data-key="15-thank-you"] a{color:#83ebd3;white-space:nowrap}
+section[data-key="15-thank-you"] a:hover{text-decoration:underline}
+section[data-key="15-thank-you"] footer{justify-content:flex-end}

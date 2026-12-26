@@ -16,6 +16,7 @@ Aşağıdaki bölüm bağlantısından dosyayı aç. GitHub'da kalem simgesine t
 - [Evaluation](slides/07-evaluation.md)
 - [Conclusion](slides/08-conclusion.md)
 - [Java demo](slides/09-demo.md)
+- [Thank you](slides/10-thank-you.md)
 
 Her slayt `# Başlık` ile başlar. İki slayt arasındaki `---` satırını koru. Kod blokları üç ters tırnak arasına yazılır. Görseller images klasöründe. Kaynak Markdown dosyalarındaki görsel yolları yayımlanan sayfaya göredir.
 
