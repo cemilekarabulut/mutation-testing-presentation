@@ -1,6 +1,6 @@
 # Mutation Testing
 
-[Sunumu aç](https://cemilekarabulut.github.io/mutation-testing-presentation/#00-giris)
+[Sunumu aç](https://cemilekarabulut.github.io/mutation-testing-presentation/?v=1c502d4#00-giris)
 
 ## Slaytı düzenleme
 
