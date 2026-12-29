@@ -37,7 +37,7 @@ body{overflow:visible;print-color-adjust:exact}
 }
 
 section:nth-child(2) li{font-size:31px}
-section:nth-child(15) h1,section:last-child h1{margin-top:200px;font-size:95px}
+section[data-key="14-demo"] h1,section:last-child h1{margin-top:200px;font-size:95px}
 dialog{max-height:85vh;overflow:auto}
 section:nth-child(13) td{font-size:26px}
 section:nth-child(12) p{margin:15px 0}
@@ -184,3 +184,10 @@ section[data-key="15-thank-you"] em{font-style:italic;font-weight:400;color:inhe
 section[data-key="15-thank-you"] a{color:#83ebd3;white-space:nowrap}
 section[data-key="15-thank-you"] a:hover{text-decoration:underline}
 section[data-key="15-thank-you"] footer{justify-content:flex-end}
+
+section[data-key="12-selection"] .body{display:grid;grid-template-columns:54% 43%;gap:30px 3%;align-items:center}
+section[data-key="12-selection"] p{margin:0}
+section[data-key="12-selection"] table{font-size:26px}
+section[data-key="12-selection"] table td:last-child{width:180px}
+section[data-key="12-selection"] p:last-child{grid-column:1/-1;border-top:1px solid #bacac7;padding-top:24px;font-size:29px}
+section[data-key="12-selection"] p:last-child strong{font-size:36px}
