@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | `targetClasses` | Classes PIT mutates | `dev.demo.CheckoutService` |
 | `targetTests` | Tests PIT runs | `dev.demo.CheckoutTest` |
-| `mutators` | Mutation operators | `DEFAULTS` |
+| `mutators` | Mutation operators | `DEFAULTS` or `CONDITIONALS_BOUNDARY` |
 | `outputFormats` | Report formats | `HTML`, `XML` |
 
 <pre>mvn test org.pitest:pitest-maven:mutationCoverage</pre>
