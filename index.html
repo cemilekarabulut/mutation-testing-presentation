@@ -15,7 +15,7 @@ layout: null
 {% for part in parts %}
 {% assign number = forloop.index0 | plus: 0 %}
 <section data-group="Introduction" data-key="{{ keys[number] }}">
-<header>INTRODUCTION</header>
+<header>{% if forloop.first %}INTRODUCTION{% else %}&nbsp;{% endif %}</header>
 <div class="body">{{ part | markdownify | replace: 'src="./images/', 'src="./mutation-testing/images/' }}</div>
 <footer>{{ refs[number] }}<span></span></footer>
 </section>
@@ -24,8 +24,8 @@ layout: null
 {% assign parts = source | split: divider %}
 {% for part in parts %}
 {% assign number = forloop.index0 | plus: 2 %}
-<section data-group="Mutants and mutant analysis" data-key="{{ keys[number] }}">
-<header>MUTANTS AND MUTANT ANALYSIS</header>
+<section data-group="Mutants and mutation analysis" data-key="{{ keys[number] }}">
+<header>MUTANTS AND MUTATION ANALYSIS</header>
 <div class="body">{{ part | markdownify | replace: 'src="./images/', 'src="./mutation-testing/images/' }}</div>
 <footer>{{ refs[number] }}<span></span></footer>
 </section>

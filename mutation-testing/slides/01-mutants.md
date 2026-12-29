@@ -11,7 +11,7 @@ Mutant      return price >= 100;
 
 ---
 
-# Mutant analysis
+# Mutation analysis
 
 ```java
 assertFalse(hasDiscount(90));
